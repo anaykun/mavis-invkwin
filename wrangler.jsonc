@@ -6,5 +6,11 @@
 	"assets": {
 		"directory": "./build",
 		"not_found_handling": "404-page"
-	}
+	},
+	"routes": [
+		{
+			"pattern": "mavis-invkwin.anaykun.com",
+			"custom_domain": true
+		}
+	]
 }
